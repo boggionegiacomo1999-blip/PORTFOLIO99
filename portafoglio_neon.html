@@ -176,11 +176,11 @@ transition: transform .15s;
 .etf-card:hover { transform: translateY(-1px); }
 
 /* Neon border using box-shadow */
-.etf-card[data-col="blue"]   { border: 1px solid var(–c-blue);   box-shadow: 0 0 12px rgba(0,170,255,0.25),   inset 0 0 30px rgba(0,170,255,0.04); }
-.etf-card[data-col="yellow"] { border: 1px solid var(–c-yellow);  box-shadow: 0 0 12px rgba(255,230,0,0.25),   inset 0 0 30px rgba(255,230,0,0.04); }
-.etf-card[data-col="violet"] { border: 1px solid var(–c-violet);  box-shadow: 0 0 12px rgba(204,0,255,0.25),   inset 0 0 30px rgba(204,0,255,0.04); }
-.etf-card[data-col="orange"] { border: 1px solid var(–c-orange);  box-shadow: 0 0 12px rgba(255,102,0,0.25),   inset 0 0 30px rgba(255,102,0,0.04); }
-.etf-card[data-col="pink"]   { border: 1px solid var(–c-pink);    box-shadow: 0 0 12px rgba(255,0,102,0.25),   inset 0 0 30px rgba(255,0,102,0.04); }
+.etf-card[data-col=“blue”]   { border: 1px solid var(–c-blue);   box-shadow: 0 0 12px rgba(0,170,255,0.25),   inset 0 0 30px rgba(0,170,255,0.04); }
+.etf-card[data-col=“yellow”] { border: 1px solid var(–c-yellow);  box-shadow: 0 0 12px rgba(255,230,0,0.25),   inset 0 0 30px rgba(255,230,0,0.04); }
+.etf-card[data-col=“violet”] { border: 1px solid var(–c-violet);  box-shadow: 0 0 12px rgba(204,0,255,0.25),   inset 0 0 30px rgba(204,0,255,0.04); }
+.etf-card[data-col=“orange”] { border: 1px solid var(–c-orange);  box-shadow: 0 0 12px rgba(255,102,0,0.25),   inset 0 0 30px rgba(255,102,0,0.04); }
+.etf-card[data-col=“pink”]   { border: 1px solid var(–c-pink);    box-shadow: 0 0 12px rgba(255,0,102,0.25),   inset 0 0 30px rgba(255,0,102,0.04); }
 
 /* Header band */
 .etf-hdr {
@@ -189,11 +189,11 @@ justify-content: space-between;
 align-items: center;
 padding: 12px 14px;
 }
-.etf-card[data-col="blue"]   .etf-hdr { background: rgba(0,170,255,0.18);  border-bottom: 2px solid var(–c-blue); }
-.etf-card[data-col="yellow"] .etf-hdr { background: rgba(255,230,0,0.14);  border-bottom: 2px solid var(–c-yellow); }
-.etf-card[data-col="violet"] .etf-hdr { background: rgba(204,0,255,0.16);  border-bottom: 2px solid var(–c-violet); }
-.etf-card[data-col="orange"] .etf-hdr { background: rgba(255,102,0,0.16);  border-bottom: 2px solid var(–c-orange); }
-.etf-card[data-col="pink"]   .etf-hdr { background: rgba(255,0,102,0.16);  border-bottom: 2px solid var(–c-pink); }
+.etf-card[data-col=“blue”]   .etf-hdr { background: rgba(0,170,255,0.18);  border-bottom: 2px solid var(–c-blue); }
+.etf-card[data-col=“yellow”] .etf-hdr { background: rgba(255,230,0,0.14);  border-bottom: 2px solid var(–c-yellow); }
+.etf-card[data-col=“violet”] .etf-hdr { background: rgba(204,0,255,0.16);  border-bottom: 2px solid var(–c-violet); }
+.etf-card[data-col=“orange”] .etf-hdr { background: rgba(255,102,0,0.16);  border-bottom: 2px solid var(–c-orange); }
+.etf-card[data-col=“pink”]   .etf-hdr { background: rgba(255,0,102,0.16);  border-bottom: 2px solid var(–c-pink); }
 
 .etf-ticker {
 font-family: var(–sans);
@@ -205,7 +205,7 @@ letter-spacing: .06em;
 .etf-val  { font-size: 17px; font-weight: 700; text-align: right; }
 .etf-badge { font-size: 8px; background: rgba(0,0,0,0.4); border-radius: 2px; padding: 1px 5px; margin-left: 5px; opacity: .8; }
 
-/* Neon text glow per colour -- full glow (used by titles/headers) */
+/* Neon text glow per colour — full glow (used by titles/headers) */
 .col-blue   { color: var(–c-blue)  !important; text-shadow: 0 0 2px rgba(0,170,255,0.45), 0 0 12px rgba(0,170,255,0.3); }
 .col-yellow { color: var(–c-yellow)!important; text-shadow: 0 0 2px rgba(255,230,0,0.45), 0 0 12px rgba(255,230,0,0.3); }
 .col-violet { color: var(–c-violet)!important; text-shadow: 0 0 2px rgba(204,0,255,0.45), 0 0 12px rgba(204,0,255,0.3); }
@@ -214,7 +214,7 @@ letter-spacing: .06em;
 .col-green  { color: var(–c-green) !important; text-shadow: 0 0 2px rgba(0,255,136,0.45), 0 0 12px rgba(0,255,136,0.3); }
 .col-red    { color: var(–c-red)   !important; text-shadow: 0 0 2px rgba(255,17,68,0.45), 0 0 12px rgba(255,17,68,0.3); }
 
-/* Reduced glow for data values inside ETF rows -- same neon colour, softer light */
+/* Reduced glow for data values inside ETF rows — same neon colour, softer light */
 .etf-row .row-val.col-blue   { text-shadow: 0 0 1px rgba(0,170,255,0.45); }
 .etf-row .row-val.col-yellow { text-shadow: 0 0 1px rgba(255,230,0,0.45); }
 .etf-row .row-val.col-violet { text-shadow: 0 0 1px rgba(204,0,255,0.45); }
@@ -223,14 +223,14 @@ letter-spacing: .06em;
 .etf-row .row-val.col-green  { text-shadow: 0 0 1px rgba(0,255,136,0.45); }
 .etf-row .row-val.col-red    { text-shadow: 0 0 1px rgba(255,17,68,0.45); }
 
-/* ETF header big value -- slightly softer glow than the full neon titles */
+/* ETF header big value — slightly softer glow than the full neon titles */
 .etf-val.col-blue   { text-shadow: 0 0 1px rgba(0,170,255,0.36); }
 .etf-val.col-yellow { text-shadow: 0 0 1px rgba(255,230,0,0.36); }
 .etf-val.col-violet { text-shadow: 0 0 1px rgba(204,0,255,0.36); }
 .etf-val.col-orange { text-shadow: 0 0 1px rgba(255,102,0,0.36); }
 .etf-val.col-pink   { text-shadow: 0 0 1px rgba(255,0,102,0.36); }
 
-/* Obiettivo values -- same softer neon */
+/* Obiettivo values — same softer neon */
 .obj-val.col-blue  { text-shadow: 0 0 1px rgba(0,170,255,0.36); }
 .obj-val.col-green { text-shadow: 0 0 1px rgba(0,255,136,0.36); }
 .obj-val.col-red   { text-shadow: 0 0 1px rgba(255,17,68,0.36); }
@@ -251,11 +251,11 @@ content: ‘’;
 position: absolute; left: 0; top: 0; bottom: 0;
 width: 3px;
 }
-.etf-card[data-col="blue"]   .etf-row::before { background: var(–c-blue);   box-shadow: 2px 0 8px var(–c-blue); }
-.etf-card[data-col="yellow"] .etf-row::before { background: var(–c-yellow); box-shadow: 2px 0 8px var(–c-yellow); }
-.etf-card[data-col="violet"] .etf-row::before { background: var(–c-violet); box-shadow: 2px 0 8px var(–c-violet); }
-.etf-card[data-col="orange"] .etf-row::before { background: var(–c-orange); box-shadow: 2px 0 8px var(–c-orange); }
-.etf-card[data-col="pink"]   .etf-row::before { background: var(–c-pink);   box-shadow: 2px 0 8px var(–c-pink); }
+.etf-card[data-col=“blue”]   .etf-row::before { background: var(–c-blue);   box-shadow: 2px 0 8px var(–c-blue); }
+.etf-card[data-col=“yellow”] .etf-row::before { background: var(–c-yellow); box-shadow: 2px 0 8px var(–c-yellow); }
+.etf-card[data-col=“violet”] .etf-row::before { background: var(–c-violet); box-shadow: 2px 0 8px var(–c-violet); }
+.etf-card[data-col=“orange”] .etf-row::before { background: var(–c-orange); box-shadow: 2px 0 8px var(–c-orange); }
+.etf-card[data-col=“pink”]   .etf-row::before { background: var(–c-pink);   box-shadow: 2px 0 8px var(–c-pink); }
 
 .etf-row:nth-child(odd)  { background: rgba(0,170,255,0.015); }
 .etf-row:nth-child(even) { background: transparent; }
@@ -813,10 +813,10 @@ border-left: 2px solid #cc00ff; border-radius: 4px;
 .api-tech-info strong { color: #cc99ff; }
 
 /* ════════════════════════════════════════════════════════════════
-AETHERFORGE -- Advanced visualization & intelligence layer
+AETHERFORGE — Advanced visualization & intelligence layer
 ════════════════════════════════════════════════════════════════ */
 
-/* AETHER VOICE -- floating orb that follows scroll */
+/* AETHER VOICE — floating orb that follows scroll */
 .aether-voice {
 position: fixed;
 bottom: 372px;
@@ -945,7 +945,7 @@ background: none; border: none; color: #7aaabb;
 cursor: pointer; font-size: 14px; padding: 0;
 }
 
-/* PARTICLE CANVAS -- flows between correlated assets */
+/* PARTICLE CANVAS — flows between correlated assets */
 .aether-particles {
 position: fixed; inset: 0; z-index: 1;
 pointer-events: none;
@@ -971,7 +971,7 @@ pointer-events: none;
 }
 .etf-card:hover::after { opacity: 1; }
 
-/* AETHER PANEL -- main futuristic widget area */
+/* AETHER PANEL — main futuristic widget area */
 .aether-panel {
 margin: 14px 16px;
 background: linear-gradient(135deg, rgba(0,8,22,0.85), rgba(15,0,30,0.85));
@@ -1050,7 +1050,7 @@ text-shadow: 0 0 3px rgba(0,255,204,0.3);
 .aether-stat-val.good { color: #00ff88; text-shadow: 0 0 3px rgba(0,255,136,0.4); }
 .aether-stat-val.bad  { color: #ff6088; text-shadow: 0 0 3px rgba(255,17,68,0.4); }
 
-/* CODE STREAM -- live algorithm visualization */
+/* CODE STREAM — live algorithm visualization */
 .aether-code {
 background: rgba(0,5,15,0.85);
 border-radius: 4px;
@@ -1169,7 +1169,7 @@ mix-blend-mode: overlay;
 
 /* ═══ HEALTH CENTER ═══ */
 /* ════════════════════════════════════════════════════════════
-HEALTH CENTER -- Diagnostics, system tests, integrity pulse
+HEALTH CENTER — Diagnostics, system tests, integrity pulse
 ════════════════════════════════════════════════════════════ */
 
 .aether-health {
@@ -1367,7 +1367,7 @@ text-shadow: 0 0 3px rgba(0,255,204,0.4);
 
 /* ═══ FX LAYER ═══ */
 /* ════════════════════════════════════════════════════════════
-FX LAYER -- Glassmorphism, ripple, parallax, holographic
+FX LAYER — Glassmorphism, ripple, parallax, holographic
 ════════════════════════════════════════════════════════════ */
 
 /* Enhanced glassmorphism - applies subtle blur to existing panels */
@@ -1443,7 +1443,7 @@ animation: vol-pulse 3s ease-in-out infinite;
 50%      { box-shadow: 0 0 18px rgba(255,17,68,0.4); }
 }
 
-/* Code stream -- live algorithm running */
+/* Code stream — live algorithm running */
 .aether-codestream {
 margin: 14px 16px;
 background: linear-gradient(135deg, rgba(0,8,22,0.85), rgba(15,8,30,0.85));
@@ -1613,7 +1613,7 @@ box-shadow: 0 0 6px rgba(0,255,136,0.5);
 
 /* ═══ AUTOFIX ═══ */
 /* ════════════════════════════════════════════════════════════
-AETHERFORGE AUTOFIX -- Self-healing engine
+AETHERFORGE AUTOFIX — Self-healing engine
 ════════════════════════════════════════════════════════════ */
 .aether-autofix {
 margin: 14px 16px;
@@ -1808,7 +1808,7 @@ animation: af-border-pulse 2.5s ease-in-out infinite;
 50%     { box-shadow: 0 4px 18px rgba(0,0,0,0.3), 0 0 0 1px rgba(255,153,0,0.7), 0 0 16px rgba(255,153,0,0.3), inset 0 1px 0 rgba(255,153,0,0.4); }
 }
 
-/* Disable the old fab-wrap container -- we position children individually */
+/* Disable the old fab-wrap container — we position children individually */
 .fab-wrap {
 position: static !important;
 display: contents !important;
@@ -1916,7 +1916,7 @@ right: 64px !important;
 left: auto !important;
 }
 
-/* ═══ AI MODAL LAYOUT FIX -- sticky footer, no overlap ═══ */
+/* ═══ AI MODAL LAYOUT FIX — sticky footer, no overlap ═══ */
 .ai-modal-content {
 width: 100% !important;
 max-width: 700px !important;
@@ -1995,7 +1995,7 @@ align-self: stretch !important;
 }
 
 /* ════════════════════════════════════════════════════════════
-FAB BAR -- Horizontal bottom bar, always fixed, never overlap content
+FAB BAR — Horizontal bottom bar, always fixed, never overlap content
 ════════════════════════════════════════════════════════════ */
 
 /* Disable old fab-wrap container */
@@ -2022,7 +2022,7 @@ height: 50px !important;
 margin: 0 !important;
 }
 
-/* Horizontal positions -- distributed evenly */
+/* Horizontal positions — distributed evenly */
 /* Order from LEFT to RIGHT: reset, refresh, add (or save/edit), API, AI, Voice */
 
 /* USA portfolio buttons: reset, refresh, add */
@@ -2039,7 +2039,7 @@ margin: 0 !important;
 .fab-ai           { right: 66px !important;  left: auto !important; }
 .aether-voice     { right: 8px !important;   left: auto !important; }
 
-/* Bubble -- appears above the FAB bar */
+/* Bubble — appears above the FAB bar */
 .aether-bubble {
 position: fixed !important;
 bottom: 80px !important;
@@ -2102,9 +2102,9 @@ text-align: center !important;
   </div>
   <div class="ai-content" id="ai-content">
     <div class="ai-stats" id="ai-stats">
-      <div class="ai-stat"><div class="ai-stat-lbl">SCORE</div><div class="ai-stat-val" id="ai-score">--</div></div>
-      <div class="ai-stat"><div class="ai-stat-lbl">EFF. N</div><div class="ai-stat-val" id="ai-effn">--</div></div>
-      <div class="ai-stat"><div class="ai-stat-lbl">CONC.</div><div class="ai-stat-val" id="ai-conc">--</div></div>
+      <div class="ai-stat"><div class="ai-stat-lbl">SCORE</div><div class="ai-stat-val" id="ai-score">—</div></div>
+      <div class="ai-stat"><div class="ai-stat-lbl">EFF. N</div><div class="ai-stat-val" id="ai-effn">—</div></div>
+      <div class="ai-stat"><div class="ai-stat-lbl">CONC.</div><div class="ai-stat-val" id="ai-conc">—</div></div>
     </div>
     <div class="ai-suggestions" id="ai-suggestions">Calcolo in corso...</div>
   </div>
@@ -2115,23 +2115,23 @@ text-align: center !important;
 <div class="kpi-strip">
   <div class="kpi blue">
     <div class="kpi-lbl">VALORE TOTALE</div>
-    <div class="kpi-val" id="kpi-val">--</div>
+    <div class="kpi-val" id="kpi-val">—</div>
     <div class="kpi-sub">patrimonio attuale</div>
   </div>
   <div class="kpi" id="kpi-pl-card">
     <div class="kpi-lbl">PROFIT / LOSS</div>
-    <div class="kpi-val" id="kpi-pl">--</div>
-    <div class="kpi-sub" id="kpi-pl-sub">--</div>
+    <div class="kpi-val" id="kpi-pl">—</div>
+    <div class="kpi-sub" id="kpi-pl-sub">—</div>
   </div>
   <div class="kpi green">
     <div class="kpi-lbl">DIV. ANNUI EQUIV.</div>
-    <div class="kpi-val" id="kpi-div">--</div>
-    <div class="kpi-sub" id="kpi-div-sub">--</div>
+    <div class="kpi-val" id="kpi-div">—</div>
+    <div class="kpi-sub" id="kpi-div-sub">—</div>
   </div>
   <div class="kpi red">
     <div class="kpi-lbl">COSTI ANNUI TER</div>
-    <div class="kpi-val" id="kpi-cost">--</div>
-    <div class="kpi-sub" id="kpi-cost-sub">--</div>
+    <div class="kpi-val" id="kpi-cost">—</div>
+    <div class="kpi-sub" id="kpi-cost-sub">—</div>
   </div>
 </div>
 
@@ -2164,17 +2164,17 @@ text-align: center !important;
     </div>
     <div class="obj-cell">
       <div class="obj-lbl">VALORE ATTUALE</div>
-      <div class="obj-val col-blue" id="obj-val">--</div>
+      <div class="obj-val col-blue" id="obj-val">—</div>
     </div>
     <div class="obj-cell">
       <div class="obj-lbl">MANCANO ANCORA</div>
-      <div class="obj-val col-red" id="obj-gap">--</div>
+      <div class="obj-val col-red" id="obj-gap">—</div>
     </div>
   </div>
   <div class="prog-wrap">
     <div class="prog-lbl">
       <span>PROGRESSO VERSO €200.000</span>
-      <span id="prog-pct" class="col-blue">--</span>
+      <span id="prog-pct" class="col-blue">—</span>
     </div>
     <div class="prog-bg">
       <div class="prog-fill" id="prog-fill" style="width:0%"></div>
@@ -2274,11 +2274,11 @@ function render() {
     totVal += c.val; totPl += c.pl; totDiv += c.div;
     totCost += c.cost; totCar += e.carico;
 
-    const pct  = '--';
+    const pct  = '—';
     const plCls = c.pl >= 0 ? 'col-green' : 'col-red';
     const divStr = c.div > 0
       ? `${fe(c.div)} &nbsp;|&nbsp; €${c.divm.toFixed(2)}/mese`
-      : '-- &nbsp;(reinvestito nel NAV)';
+      : '— &nbsp;(reinvestito nel NAV)';
 
     const card = document.createElement('div');
     card.className = 'etf-card';
@@ -2302,7 +2302,7 @@ function render() {
         </div>
         <div class="etf-row">
           <div class="row-lbl">PESO PORTAFOGLIO</div>
-          <div class="row-val col-${e.col}" id="w-${i}">--</div>
+          <div class="row-val col-${e.col}" id="w-${i}">—</div>
         </div>
         <div class="etf-row">
           <div class="row-lbl">PROFIT / LOSS</div>
@@ -2384,7 +2384,7 @@ document.getElementById('modal').addEventListener('click', e => {
 });
 
 // ══════════════════════════════════════════════════════════
-// LIVE PRICE FETCHING -- FALLBACK CHAIN
+// LIVE PRICE FETCHING — FALLBACK CHAIN
 // ══════════════════════════════════════════════════════════
 const YAHOO_SUFFIXES = ['', '.MI', '.L', '.DE', '.AS', '.PA', '.SW', '.MU', '.F'];
 const CORS_PROXIES = [
@@ -2427,7 +2427,7 @@ async function fetchYahoo(ticker) {
   throw new Error('Yahoo failed all proxies');
 }
 
-// Stooq CSV endpoint -- often works without CORS proxy, but fallback through proxy too
+// Stooq CSV endpoint — often works without CORS proxy, but fallback through proxy too
 async function fetchStooq(ticker) {
   const variants = [ticker.toLowerCase() + '.uk', ticker.toLowerCase(), ticker.toLowerCase() + '.de'];
   for (const v of variants) {
@@ -2635,7 +2635,7 @@ if (etfs.length > 0) {
 }
 
 // ══════════════════════════════════════════════════════════
-// PORTFOLIO INTELLIGENCE LAYER -- v1
+// PORTFOLIO INTELLIGENCE LAYER — v1
 // ══════════════════════════════════════════════════════════
 // Tutti i moduli operano in O(n) e sono memoizzati dove possibile
 
@@ -2650,14 +2650,14 @@ function memo(key, ttlMs, fn) {
   return v;
 }
 
-// ── 2. PARALLEL FETCH -- fetch all prices concurrently ──────
+// ── 2. PARALLEL FETCH — fetch all prices concurrently ──────
 async function refreshAllPricesParallel() {
   if (!etfs || etfs.length === 0) { showToast('NESSUNA POSIZIONE'); return; }
   const btn = document.getElementById('refresh-all-btn');
   const status = document.getElementById('refresh-status');
   if (btn) { btn.disabled = true; btn.classList.add('spinning'); btn.textContent = '⟳ AGGIORNAMENTO PARALLELO...'; }
 
-  // Launch ALL fetches in parallel -- much faster than sequential
+  // Launch ALL fetches in parallel — much faster than sequential
   const startTime = performance.now();
   const results = await Promise.allSettled(
     etfs.map(e => fetchLivePriceFor(e.ticker))
@@ -2701,7 +2701,7 @@ if (typeof refreshAllPrices === 'function') {
   window.refreshAllPrices = refreshAllPricesParallel;
 }
 
-// ── 3. PORTFOLIO ANALYTICS -- risk, diversification, suggestions ──
+// ── 3. PORTFOLIO ANALYTICS — risk, diversification, suggestions ──
 function computeAnalytics() {
   if (!etfs || etfs.length === 0) return null;
 
@@ -2710,7 +2710,7 @@ function computeAnalytics() {
 
   const weights = etfs.map(e => (e.qty * e.price) / totVal);
 
-  // Herfindahl-Hirschman Index (HHI) -- concentrazione
+  // Herfindahl-Hirschman Index (HHI) — concentrazione
   // 0 = perfetta diversificazione, 1 = tutto in un asset
   const hhi = weights.reduce((s, w) => s + w*w, 0);
 
@@ -2757,7 +2757,7 @@ function computeAnalytics() {
   };
 }
 
-// ── 4. AI SUGGESTIONS -- semplice heuristic engine ──────────
+// ── 4. AI SUGGESTIONS — semplice heuristic engine ──────────
 function generateSuggestions() {
   const a = computeAnalytics();
   if (!a) return ['Aggiungi posizioni per ricevere suggerimenti'];
@@ -2806,7 +2806,7 @@ function generateSuggestions() {
   return suggestions;
 }
 
-// ── 5. AUTO-OPTIMIZER -- suggerisce ribilanciamento ─────────
+// ── 5. AUTO-OPTIMIZER — suggerisce ribilanciamento ─────────
 // Calcola pesi target equi e suggerisce delta per riequilibrare
 function computeOptimalRebalance() {
   const a = computeAnalytics();
@@ -2831,7 +2831,7 @@ function computeOptimalRebalance() {
   return adjustments;
 }
 
-// ── 6. SMART STORAGE -- debounced saves to avoid storage thrash ─
+// ── 6. SMART STORAGE — debounced saves to avoid storage thrash ─
 let _saveTimer = null;
 function smartSave() {
   if (_saveTimer) clearTimeout(_saveTimer);
@@ -2867,7 +2867,7 @@ function renderAI() {
   const sEl = document.getElementById('ai-suggestions');
   if (!scoreEl) return;
   if (!a) {
-    scoreEl.textContent = '--'; effEl.textContent = '--'; concEl.textContent = '--';
+    scoreEl.textContent = '—'; effEl.textContent = '—'; concEl.textContent = '—';
     if (sEl) sEl.textContent = 'Aggiungi posizioni per analisi.';
     return;
   }
@@ -2906,7 +2906,7 @@ function toggleAi() {
 
 
 // ══════════════════════════════════════════════════════════
-// AI LOGIC -- Gemini 2.0 Flash with Web Grounding
+// AI LOGIC — Gemini 2.0 Flash with Web Grounding
 // ══════════════════════════════════════════════════════════
 
 const GEMINI_KEY_STORAGE = 'gemini_api_key_v1';
@@ -3112,7 +3112,7 @@ async function callGemini(apiKey, systemPrompt, userMessage) {
 
     let r;
     try {
-      // Solo Content-Type -- niente header custom per evitare preflight
+      // Solo Content-Type — niente header custom per evitare preflight
       r = await fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -3257,7 +3257,7 @@ if (_origRefresh) {
 
 // ═══ MULTI-PROVIDER SYSTEM ═══
 // ══════════════════════════════════════════════════════════
-// MULTI-PROVIDER PRICE FETCHING -- INTELLIGENT FALLBACK
+// MULTI-PROVIDER PRICE FETCHING — INTELLIGENT FALLBACK
 // ══════════════════════════════════════════════════════════
 // Architecture:
 //   - 5 providers in priority order
@@ -3410,7 +3410,7 @@ async function fetchAlphaVantage(ticker) {
 }
 
 // ── PROVIDER 4: Yahoo (existing fetchYahoo function via proxies) ──
-// Already defined in optimizer/fetch_chain -- we just wrap it
+// Already defined in optimizer/fetch_chain — we just wrap it
 
 // ── PROVIDER 5: Stooq (existing fetchStooq function) ────
 // Already defined
@@ -3449,7 +3449,7 @@ function rateBoost(h) {
   return (h.ok / total) * 0.5;  // up to 0.5 priority boost
 }
 
-// ── INTELLIGENT FETCH -- tries cache, then race-to-first ────
+// ── INTELLIGENT FETCH — tries cache, then race-to-first ────
 async function fetchLivePriceFor(ticker) {
   // 1. Cache check (instant)
   const cached = cacheGet(ticker);
@@ -3605,7 +3605,7 @@ function refreshApiHealth() {
 
 
 // ════════════════════════════════════════════════════════════════
-// AETHERFORGE -- Quant engine, Monte Carlo, Aether Voice
+// AETHERFORGE — Quant engine, Monte Carlo, Aether Voice
 // ════════════════════════════════════════════════════════════════
 
 (function() {
@@ -3887,7 +3887,7 @@ function renderStressGrid() {
   }).join('');
 }
 
-// ── AETHER VOICE -- proactive scroll-aware insight ────
+// ── AETHER VOICE — proactive scroll-aware insight ────
 let _lastBubbleTime = 0;
 let _bubbleHideTimer = null;
 const SCROLL_INSIGHTS = [
@@ -4031,7 +4031,7 @@ window.aetherShowBubble = maybeShowBubble;
 
 // ═══ PERF LAYER ═══
 // ════════════════════════════════════════════════════════════
-// PERFORMANCE LAYER -- DOM cache, RAF batching, smart updates
+// PERFORMANCE LAYER — DOM cache, RAF batching, smart updates
 // ════════════════════════════════════════════════════════════
 
 const _domCache = new Map();
@@ -4117,7 +4117,7 @@ window.idleCallback = idleCallback;
 
 // ═══ HEALTH CENTER ═══
 // ════════════════════════════════════════════════════════════
-// HEALTH & TEST CENTER -- Full system diagnostics
+// HEALTH & TEST CENTER — Full system diagnostics
 // ════════════════════════════════════════════════════════════
 
 (function() {
@@ -4130,7 +4130,7 @@ let _hcCanvas, _hcCtx;
 let _hcPulseTime = 0;
 let _hcCurrentLog = [];
 
-// ── INTEGRITY PULSE -- holographic heartbeat ─────────────
+// ── INTEGRITY PULSE — holographic heartbeat ─────────────
 function initIntegrityPulse() {
   _hcCanvas = document.getElementById('integrity-pulse');
   if (!_hcCanvas) return;
@@ -4447,7 +4447,7 @@ function setText(id, text) {
 
 // ═══ FX LAYER ═══
 // ════════════════════════════════════════════════════════════
-// FX LAYER -- Ripple, Parallax, Code Stream, Sentiment, Backtest,
+// FX LAYER — Ripple, Parallax, Code Stream, Sentiment, Backtest,
 //            Tax engine, ESG scoring, Retirement Monte Carlo
 // ════════════════════════════════════════════════════════════
 
@@ -4788,7 +4788,7 @@ if (document.readyState === 'complete' || document.readyState === 'interactive')
 
 // ═══ AUTOFIX ═══
 // ════════════════════════════════════════════════════════════
-// AETHERFORGE AUTOFIX -- Self-healing engine
+// AETHERFORGE AUTOFIX — Self-healing engine
 // Captures runtime errors and auto-resolves common issues.
 // ════════════════════════════════════════════════════════════
 
@@ -5393,7 +5393,7 @@ window.afClearFixed = afClearFixed;
 
 
 // ════════════════════════════════════════════════════════════
-// REFRESH ALL PANELS -- ensures ALL aether panels render after data changes
+// REFRESH ALL PANELS — ensures ALL aether panels render after data changes
 // ════════════════════════════════════════════════════════════
 function refreshAllPanels() {
   const safeCall = (name, fn) => {
@@ -5428,7 +5428,7 @@ window.refreshAllPanels = refreshAllPanels;
     try { refreshAllPanels(); } catch(e) {}
     // Check if at least the AI score is populated
     const scoreEl = document.getElementById('ai-score');
-    const scorePopulated = scoreEl && scoreEl.textContent && scoreEl.textContent !== '--' && scoreEl.textContent !== '';
+    const scorePopulated = scoreEl && scoreEl.textContent && scoreEl.textContent !== '—' && scoreEl.textContent !== '';
     if (!scorePopulated && attempts < 10) {
       setTimeout(tick, 500);
     }
@@ -5520,7 +5520,7 @@ window.refreshAllPanels = refreshAllPanels;
         <div class="api-provider-name">Twelve Data</div>
         <div class="api-provider-info">800 richieste/giorno · real-time · CORS ✓</div>
       </div>
-      <div class="api-provider-status" id="status-twelve">--</div>
+      <div class="api-provider-status" id="status-twelve">—</div>
     </div>
     <div class="api-setup-link">
       <a href="https://twelvedata.com/signup" target="_blank" rel="noopener">→ Registrati su twelvedata.com</a> (gratis, no carta) → API Keys → copia
@@ -5535,7 +5535,7 @@ window.refreshAllPanels = refreshAllPanels;
         <div class="api-provider-name">Finnhub</div>
         <div class="api-provider-info">60 richieste/min · real-time · CORS ✓</div>
       </div>
-      <div class="api-provider-status" id="status-finnhub">--</div>
+      <div class="api-provider-status" id="status-finnhub">—</div>
     </div>
     <div class="api-setup-link">
       <a href="https://finnhub.io/register" target="_blank" rel="noopener">→ Registrati su finnhub.io</a> → Dashboard → API Key
@@ -5550,7 +5550,7 @@ window.refreshAllPanels = refreshAllPanels;
         <div class="api-provider-name">Alpha Vantage</div>
         <div class="api-provider-info">25 richieste/giorno · CORS ✓</div>
       </div>
-      <div class="api-provider-status" id="status-alphavantage">--</div>
+      <div class="api-provider-status" id="status-alphavantage">—</div>
     </div>
     <div class="api-setup-link">
       <a href="https://www.alphavantage.co/support/#api-key" target="_blank" rel="noopener">→ Ottieni key su alphavantage.co</a> (solo email)
@@ -5570,7 +5570,7 @@ window.refreshAllPanels = refreshAllPanels;
       <div class="api-provider-status active" id="status-yahoo">BUILT-IN</div>
     </div>
     <div class="api-setup-link">
-      ✓ <strong>Sempre attivo</strong> -- usato automaticamente come fallback se i provider con key falliscono. Nessuna registrazione necessaria.
+      ✓ <strong>Sempre attivo</strong> — usato automaticamente come fallback se i provider con key falliscono. Nessuna registrazione necessaria.
     </div>
   </div>
 
@@ -5584,7 +5584,7 @@ window.refreshAllPanels = refreshAllPanels;
       <div class="api-provider-status active" id="status-stooq">BUILT-IN</div>
     </div>
     <div class="api-setup-link">
-      ✓ <strong>Sempre attivo</strong> -- ultimo livello di fallback. Dati gratuiti via stooq.com, nessuna chiave richiesta.
+      ✓ <strong>Sempre attivo</strong> — ultimo livello di fallback. Dati gratuiti via stooq.com, nessuna chiave richiesta.
     </div>
   </div>
 
@@ -5613,14 +5613,14 @@ window.refreshAllPanels = refreshAllPanels;
 <button class="fab-api" id="fab-api" onclick="openApiModal()" title="API Settings"><span class="fab-api-icon">◈</span><span class="fab-api-label">API</span></button>
 
 <!-- ════════════════════════════════════════════════════════════════
-     AETHERFORGE -- Visualization & intelligence widgets
+     AETHERFORGE — Visualization & intelligence widgets
      ════════════════════════════════════════════════════════════════ -->
 
 <!-- PARTICLE FIELD CANVAS -->
 
 <canvas class="aether-particles" id="aether-particles"></canvas>
 
-<!-- AETHER VOICE -- floating orb -->
+<!-- AETHER VOICE — floating orb -->
 
 <div class="aether-voice" id="aether-voice" onclick="aetherVoiceClick()">
   <div class="aether-status" id="aether-voice-status">Aether Voice · ready</div>
@@ -5633,7 +5633,7 @@ window.refreshAllPanels = refreshAllPanels;
 
 <div class="aether-bubble" id="aether-bubble">
   <button class="aether-bubble-close" onclick="aetherCloseBubble()">×</button>
-  <div id="aether-bubble-text">--</div>
+  <div id="aether-bubble-text">—</div>
   <div class="aether-bubble-actions" id="aether-bubble-actions"></div>
 </div>
 
@@ -5646,10 +5646,10 @@ window.refreshAllPanels = refreshAllPanels;
   </div>
   <canvas class="aether-mc-canvas" id="aether-mc-canvas"></canvas>
   <div class="aether-mc-stats" id="aether-mc-stats">
-    <div class="aether-stat-box"><div class="aether-stat-lbl">P5 (worst)</div><div class="aether-stat-val bad" id="mc-p5">--</div></div>
-    <div class="aether-stat-box"><div class="aether-stat-lbl">MEDIAN</div><div class="aether-stat-val" id="mc-p50">--</div></div>
-    <div class="aether-stat-box"><div class="aether-stat-lbl">P95 (best)</div><div class="aether-stat-val good" id="mc-p95">--</div></div>
-    <div class="aether-stat-box"><div class="aether-stat-lbl">CVaR 5%</div><div class="aether-stat-val bad" id="mc-cvar">--</div></div>
+    <div class="aether-stat-box"><div class="aether-stat-lbl">P5 (worst)</div><div class="aether-stat-val bad" id="mc-p5">—</div></div>
+    <div class="aether-stat-box"><div class="aether-stat-lbl">MEDIAN</div><div class="aether-stat-val" id="mc-p50">—</div></div>
+    <div class="aether-stat-box"><div class="aether-stat-lbl">P95 (best)</div><div class="aether-stat-val good" id="mc-p95">—</div></div>
+    <div class="aether-stat-box"><div class="aether-stat-lbl">CVaR 5%</div><div class="aether-stat-val bad" id="mc-cvar">—</div></div>
   </div>
   <div class="aether-code" id="aether-mc-code"></div>
 </div>
@@ -5688,7 +5688,7 @@ window.refreshAllPanels = refreshAllPanels;
   </div>
   <div class="aether-twin-output">
     <div class="aether-twin-output-lbl">VALORE PROIETTATO REALE (post-inflazione)</div>
-    <div class="aether-twin-output-val" id="twin-output">--</div>
+    <div class="aether-twin-output-val" id="twin-output">—</div>
   </div>
 </div>
 
@@ -5703,7 +5703,7 @@ window.refreshAllPanels = refreshAllPanels;
 </div>
 
 <!-- ════════════════════════════════════════════════════════════
-     HEALTH CENTER -- Diagnostic dashboard with one-click scan
+     HEALTH CENTER — Diagnostic dashboard with one-click scan
      ════════════════════════════════════════════════════════════ -->
 
 <div class="aether-health" id="aether-health">
@@ -5715,7 +5715,7 @@ window.refreshAllPanels = refreshAllPanels;
     </div>
   </div>
 <!-- ════════════════════════════════════════════════════════════
-     AETHERFORGE AUTOFIX -- Self-healing engine UI
+     AETHERFORGE AUTOFIX — Self-healing engine UI
      ════════════════════════════════════════════════════════════ -->
 <div class="aether-autofix" id="aether-autofix">
   <div class="af-hdr">
@@ -5744,19 +5744,19 @@ window.refreshAllPanels = refreshAllPanels;
   </div>
 
   <div class="af-last-action" id="af-last-action" style="display:none">
-    <span class="ts" id="af-last-ts">--</span>
-    <span class="lbl" id="af-last-lbl">--</span>
-    <span id="af-last-msg">--</span>
+    <span class="ts" id="af-last-ts">—</span>
+    <span class="lbl" id="af-last-lbl">—</span>
+    <span id="af-last-msg">—</span>
   </div>
 </div>
 
 <canvas class="integrity-pulse" id="integrity-pulse"></canvas>
 
   <div class="health-metrics">
-    <div class="health-metric"><div class="lbl">UPTIME</div><div class="val" id="hc-uptime">--</div></div>
-    <div class="health-metric"><div class="lbl">CHECKS</div><div class="val" id="hc-checks">--</div></div>
-    <div class="health-metric"><div class="lbl">SCORE</div><div class="val good" id="hc-score">--</div></div>
-    <div class="health-metric"><div class="lbl">LAST SCAN</div><div class="val" id="hc-lastscan">--</div></div>
+    <div class="health-metric"><div class="lbl">UPTIME</div><div class="val" id="hc-uptime">—</div></div>
+    <div class="health-metric"><div class="lbl">CHECKS</div><div class="val" id="hc-checks">—</div></div>
+    <div class="health-metric"><div class="lbl">SCORE</div><div class="val good" id="hc-score">—</div></div>
+    <div class="health-metric"><div class="lbl">LAST SCAN</div><div class="val" id="hc-lastscan">—</div></div>
   </div>
 
   <div class="health-controls">
@@ -5783,7 +5783,7 @@ window.refreshAllPanels = refreshAllPanels;
 </div>
 
 <!-- ════════════════════════════════════════════════════════════
-     FX LAYER -- Code stream, Sentiment, Backtest, Tax, ESG, Retire
+     FX LAYER — Code stream, Sentiment, Backtest, Tax, ESG, Retire
      ════════════════════════════════════════════════════════════ -->
 
 <!-- LIVE CODE STREAM -->
